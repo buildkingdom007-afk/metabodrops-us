@@ -1,0 +1,31 @@
+# Metabo Drops Independent Guide
+
+> Independent, affiliate-funded site for US readers about Metabo Drops, a coffee-drop dietary supplement for energy and metabolism. Not the manufacturer or seller. Facts checked 1 December 2026.
+
+## Key facts
+- Liquid drops, 1 fl oz (30 ml) per bottle; official directions say 1 drop in coffee each day.
+- The vendor states it is gluten-free, vegetarian, non-GMO, soy-free and dairy-free.
+- Available only online from the official website; ships by FedEx or UPS.
+- Refund requests accepted within 60 days of the order date; return required, shipping and handling not refunded.
+- No clinical trial of the finished product was found.
+- The official website shows no ingredient amounts or Supplement Facts panel.
+- Label lines (per serving): Chlorogenic Acid; Camellia Sinensis; Chromium; L-Carnitine; L-Theanine; Vitamin Complex
+- Prices per order page: 2 Bottles $79/bottle, total $158 (Shipping fee shown at checkout), 10 Bottles $29/bottle, total $290 (FREE shipping, per the vendor), 4 Bottles $49/bottle, total $196 (Shipping fee shown at checkout)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; ClickBank is the retailer
+
+## Main pages
+- [Home](https://metabodrops-us.vercel.app/): overview and product information
+- [Benefits](https://metabodrops-us.vercel.app/#benefits)
+- [How It Works](https://metabodrops-us.vercel.app/#how-it-works)
+- [Ingredients](https://metabodrops-us.vercel.app/#ingredients)
+- [Comparison](https://metabodrops-us.vercel.app/#comparison)
+- [Pricing](https://metabodrops-us.vercel.app/#pricing)
+- [FAQ](https://metabodrops-us.vercel.app/#faqs)
+- [Sources](https://metabodrops-us.vercel.app/#sources): educational resources
+- [Privacy Policy](https://metabodrops-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://metabodrops-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://metabodrops-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://metabodrops-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://metabodrops-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://metabodrops-us.vercel.app/refund-policy/)
